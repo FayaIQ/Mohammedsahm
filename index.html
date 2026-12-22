@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كوزمتك محمد سهم | حمّلي التطبيق</title>
+<meta name="claude:search" content="صفحة تعريفية عربية لتطبيق تسوّق مستحضرات تجميل، فيها أزرار تحميل من App Store وGoogle Play، وأقسام المكياج والعناية بالبشرة والشعر والعطور، ولقطات من التطبيق. تصميم بلون عنابي وكريمي مع لمسات ذهبية. Arabic app landing page for a cosmetics shopping app.">
+
+<meta name="description" content="تطبيق كوزمتك محمد سهم: أحدث منتجات المكياج والعناية بالبشرة والشعر والعطور من أفضل الماركات العالمية، مع تجربة تسوّق سهلة وسريعة وجودة مضمونة.">
+<meta property="og:title" content="كوزمتك محمد سهم">
+<meta property="og:description" content="أحدث منتجات المكياج والعناية بالبشرة والشعر والعطور من أفضل الماركات العالمية.">
+<meta property="og:image" content="assets/icon.jpg">
+<meta name="theme-color" content="#5a1f26">
+<link rel="icon" href="assets/icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon:#5a1f26;
+    --maroon-deep:#3e1419;
+    --cream:#f1e8de;
+    --cream-2:#e9ddd0;
+    --paper:#fbf7f2;
+    --gold:#c9a25a;
+    --gold-soft:#e6cf9c;
+    --ink:#2b1a1c;
+    --muted:#7a6466;
+    --radius:22px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    overflow-x:hidden;
+    font-family:"Tajawal",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.8;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1140px,92%);margin-inline:auto}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(241,232,222,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(90,31,38,.08);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--maroon);font-size:1.15rem}
+  .brand img{width:46px;height:46px;border-radius:12px;background:#fff;box-shadow:0 2px 8px rgba(90,31,38,.12)}
+  .nav-links{display:flex;gap:28px;font-weight:500;color:var(--muted)}
+  .nav-links a:hover{color:var(--maroon)}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:12px 22px;border-radius:999px;font-weight:700;
+    transition:transform .2s, box-shadow .2s, background .2s;
+  }
+  .btn-primary{background:var(--maroon);color:#fff;box-shadow:0 8px 20px rgba(90,31,38,.25)}
+  .btn-primary:hover{transform:translateY(-2px);background:var(--maroon-deep)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:72px 0 96px;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:auto -10% -40% auto;width:620px;height:620px;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,162,90,.28),transparent 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;position:relative}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;color:var(--maroon);border:1px solid rgba(90,31,38,.12);
+    padding:6px 16px;border-radius:999px;font-size:.9rem;font-weight:700;margin-bottom:22px;
+  }
+  .eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+  h1{
+    font-family:"Amiri",serif;font-weight:700;color:var(--maroon);
+    font-size:clamp(2.4rem,5.4vw,4.2rem);line-height:1.3;margin-bottom:18px;
+  }
+  h1 span{color:var(--gold)}
+  .lead{font-size:1.2rem;color:var(--muted);max-width:34em;margin-bottom:34px}
+
+  .stores{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+  .store{
+    display:flex;align-items:center;gap:12px;
+    background:var(--ink);color:#fff;padding:10px 22px 10px 20px;border-radius:14px;min-width:190px;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .store:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(43,26,28,.25)}
+  .store svg{width:28px;height:28px;flex:none}
+  .store small{display:block;font-size:.72rem;opacity:.8;line-height:1.2}
+  .store b{display:block;white-space:nowrap;font-size:1.1rem;line-height:1.3;font-family:system-ui,sans-serif;direction:ltr;text-align:right}
+
+  .trust{display:flex;gap:30px;flex-wrap:wrap}
+  .trust div{display:flex;flex-direction:column}
+  .trust strong{font-size:1.6rem;color:var(--maroon);font-weight:800;line-height:1.2}
+  .trust span{font-size:.9rem;color:var(--muted)}
+  .stars{color:var(--gold);letter-spacing:2px}
+
+  .phones{position:relative;height:560px}
+  .phone{
+    position:absolute;width:250px;border-radius:36px;padding:9px;background:var(--ink);
+    box-shadow:0 30px 60px rgba(62,20,25,.3);
+  }
+  .phone img{border-radius:28px}
+  .phone.p1{top:0;left:50%;transform:translateX(-30%) rotate(-4deg);z-index:2}
+  .phone.p2{top:70px;left:50%;transform:translateX(-95%) rotate(6deg);opacity:.95}
+
+  /* ---------- sections ---------- */
+  section{padding:96px 0}
+  .section-head{text-align:center;max-width:620px;margin:0 auto 56px}
+  .section-head .kicker{color:var(--gold);font-weight:700;letter-spacing:.5px;margin-bottom:8px;display:block}
+  h2{font-family:"Amiri",serif;color:var(--maroon);font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.35;margin-bottom:12px}
+  .section-head p{color:var(--muted);font-size:1.08rem}
+
+  .cats{background:var(--paper)}
+  .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .cat{
+    background:#fff;border-radius:var(--radius);padding:34px 24px;text-align:center;
+    border:1px solid rgba(90,31,38,.06);transition:transform .25s, box-shadow .25s;
+  }
+  .cat:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(90,31,38,.1)}
+  .cat .ico{
+    width:76px;height:76px;margin:0 auto 18px;border-radius:22px;
+    display:grid;place-items:center;background:var(--cream);color:var(--maroon);
+  }
+  .cat .ico svg{width:38px;height:38px}
+  .cat h3{color:var(--maroon);font-size:1.2rem;margin-bottom:6px}
+  .cat p{color:var(--muted);font-size:.95rem}
+
+  .features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .feature{
+    background:linear-gradient(160deg,#fff,var(--paper));border-radius:var(--radius);padding:32px;
+    border:1px solid rgba(90,31,38,.06);
+  }
+  .feature .num{
+    width:46px;height:46px;border-radius:14px;background:var(--maroon);color:var(--gold-soft);
+    display:grid;place-items:center;font-weight:800;margin-bottom:18px;
+  }
+  .feature h3{color:var(--maroon);font-size:1.2rem;margin-bottom:6px}
+  .feature p{color:var(--muted)}
+
+  .gallery{background:var(--maroon);color:#fff;overflow:hidden}
+  .gallery h2{color:#fff}
+  .gallery .section-head p{color:rgba(255,255,255,.75)}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .shots figure{
+    background:rgba(255,255,255,.08);border-radius:30px;padding:8px;
+    transition:transform .3s;
+  }
+  .shots figure:hover{transform:translateY(-8px)}
+  .shots img{border-radius:24px}
+
+  .about-grid{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+  .about-logo{
+    width:260px;height:260px;border-radius:50%;background:#fff;padding:30px;
+    box-shadow:0 0 0 10px var(--cream-2),0 24px 48px rgba(90,31,38,.12);
+  }
+  .about p{color:var(--muted);font-size:1.1rem;margin-bottom:14px}
+
+  .cta{padding:0 0 96px}
+  .cta-box{
+    background:linear-gradient(135deg,var(--maroon),var(--maroon-deep));
+    border-radius:32px;padding:64px 40px;text-align:center;color:#fff;position:relative;overflow:hidden;
+  }
+  .cta-box::after{
+    content:"";position:absolute;width:360px;height:360px;border-radius:50%;
+    border:1px solid rgba(230,207,156,.25);top:-140px;left:-120px;
+  }
+  .cta-box h2{color:#fff}
+  .cta-box p{color:rgba(255,255,255,.8);margin-bottom:30px;font-size:1.1rem}
+  .cta-box .stores{justify-content:center;margin:0}
+  .cta-box .store{background:#fff;color:var(--ink)}
+
+  footer{border-top:1px solid rgba(90,31,38,.1);padding:30px 0;color:var(--muted);font-size:.92rem}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+  .foot a:hover{color:var(--maroon)}
+  .foot nav{display:flex;gap:20px}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr;text-align:center}
+    .lead{margin-inline:auto}
+    .stores,.trust{justify-content:center}
+    .phones{height:520px;max-width:440px;margin:0 auto;width:100%}
+    .cat-grid{grid-template-columns:repeat(2,1fr)}
+    .features-grid{grid-template-columns:1fr 1fr}
+    .shots{grid-template-columns:repeat(2,1fr)}
+    .about-grid{grid-template-columns:1fr;text-align:center}
+    .about-logo{margin:0 auto}
+    .nav-links{display:none}
+  }
+  @media (max-width:560px){
+    .hero{padding-top:44px}
+    .phone{width:200px}
+    .phone.p1{transform:translateX(-20%) rotate(-4deg)}
+    .phone.p2{transform:translateX(-80%) rotate(6deg)}
+    .store{padding:10px 14px}
+    .phones{height:440px}
+    .features-grid{grid-template-columns:1fr}
+    .cat-grid{gap:14px}
+    .cat{padding:24px 14px}
+    .store{min-width:0;flex:1}
+    .nav .btn{padding:10px 16px;font-size:.9rem}
+    section{padding:72px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand"><img src="assets/icon.jpg" alt="شعار محمد سهم">كوزمتك محمد سهم</a>
+    <nav class="nav-links">
+      <a href="#categories">الأقسام</a>
+      <a href="#features">المميزات</a>
+      <a href="#screens">لقطات التطبيق</a>
+      <a href="#about">من نحن</a>
+    </nav>
+    <a href="#download" class="btn btn-primary">حمّلي التطبيق</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>منذ 2016 · الآن في تطبيق</span>
+        <h1>جمالك يبدأ من <span>محمد سهم</span></h1>
+        <p class="lead">أحدث منتجات المكياج والعناية بالبشرة والشعر والعطور من أفضل الماركات العالمية، مع تجربة تسوّق سهلة وسريعة وجودة مضمونة، كلها بين يديكِ.</p>
+
+        <div class="stores" id="download">
+          <a class="store" href="https://apps.apple.com/us/app/%D9%83%D9%88%D8%B2%D9%85%D8%AA%D9%83-%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D9%87%D9%85/id6754592622" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.24 1.83-3.32 1.91-3.37-1.04-1.52-2.66-1.73-3.24-1.75-1.38-.14-2.69.81-3.39.81-.7 0-1.78-.79-2.92-.77-1.5.02-2.89.87-3.66 2.22-1.56 2.71-.4 6.72 1.12 8.92.74 1.07 1.63 2.28 2.79 2.24 1.12-.05 1.54-.72 2.89-.72 1.35 0 1.73.72 2.91.7 1.2-.02 1.96-1.09 2.7-2.17.85-1.24 1.2-2.45 1.22-2.51-.03-.01-2.33-.9-2.35-3.56zM14.15 6.02c.62-.75 1.03-1.78.92-2.82-.89.04-1.96.59-2.6 1.34-.57.66-1.07 1.72-.94 2.73.99.08 2-.5 2.62-1.25z"/></svg>
+            <span><small>حمّليه من</small><b>App Store</b></span>
+          </a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.faya.sahm&hl=ar" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 2.2 13.5 12l-9.9 9.8c-.36-.2-.6-.6-.6-1.1V3.3c0-.5.24-.9.6-1.1z"/><path fill="#FBBC04" d="m17 8.5-3.5 3.5L17 15.5l3.9-2.2c.8-.5.8-1.7 0-2.2L17 8.5z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0L17 8.5 13.5 12 3.6 2.2z"/><path fill="#EA4335" d="M13.5 12 17 15.5 4.8 21.8c-.4.2-.9.2-1.2 0l9.9-9.8z"/></svg>
+            <span><small>احصلي عليه من</small><b>Google Play</b></span>
+          </a>
+        </div>
+
+        <div class="trust">
+          <div><strong>4.6 <span class="stars">★★★★★</span></strong><span>تقييم App Store</span></div>
+          <div><strong>2016</strong><span>سنوات من الثقة</span></div>
+          <div><strong>مجاني</strong><span>للتحميل</span></div>
+        </div>
+      </div>
+
+      <div class="phones" aria-hidden="true">
+        <div class="phone p2"><img src="assets/shot2.jpg" alt=""></div>
+        <div class="phone p1"><img src="assets/shot1.jpg" alt="الصفحة الرئيسية لتطبيق محمد سهم"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="cats" id="categories">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">تسوّقي حسب القسم</span>
+        <h2>كل ما تحتاجينه لجمالك في مكان واحد</h2>
+        <p>تشكيلة مختارة بعناية من أشهر الماركات العالمية.</p>
+      </div>
+      <div class="cat-grid">
+        <div class="cat reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21h4a1 1 0 0 0 1-1v-9H8v9a1 1 0 0 0 1 1z"/><path d="M9 11V7l2-4h1v8"/><circle cx="18" cy="15" r="3"/><path d="M18 12V5"/></svg></div>
+          <h3>المكياج</h3>
+          <p>أحمر شفاه، ماسكارا، كونسيلر وباليتات ظلال.</p>
+        </div>
+        <div class="cat reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h6l-1 4H8z"/><rect x="6" y="7" width="8" height="14" rx="2"/><path d="M17 10c2 1 3 3 3 5s-1 4-3 5"/></svg></div>
+          <h3>العناية بالبشرة</h3>
+          <p>منظفات، مرطبات وسيرومات لبشرة صحية ونضرة.</p>
+        </div>
+        <div class="cat reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="9" height="11" rx="4"/><path d="M8.5 14v7"/><path d="M6 6v5M8.5 6v5M11 6v5"/><path d="M17 4c2 3 2 6 0 9s-2 5 0 8"/></svg></div>
+          <h3>العناية بالشعر</h3>
+          <p>شامبو، بلسم، زيوت وأدوات تصفيف.</p>
+        </div>
+        <div class="cat reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M10 6v2M14 6v2"/><rect x="5" y="8" width="14" height="14" rx="4"/><circle cx="12" cy="15" r="3"/></svg></div>
+          <h3>العطور</h3>
+          <p>روائح فاخرة تناسب كل مناسبة وذوق.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">لماذا تطبيق محمد سهم؟</span>
+        <h2>تجربة تسوّق مصمّمة لكِ</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature reveal"><div class="num">01</div><h3>ماركات عالمية أصلية</h3><p>منتجات من أفضل الماركات العالمية بجودة مضمونة.</p></div>
+        <div class="feature reveal"><div class="num">02</div><h3>تسوّق سهل وسريع</h3><p>أضيفي المنتج إلى السلة بلمسة واحدة وأكملي طلبك خلال ثوانٍ.</p></div>
+        <div class="feature reveal"><div class="num">03</div><h3>أحدث المنتجات أولاً</h3><p>تابعي وصول الجديد باستمرار من الصفحة الرئيسية.</p></div>
+        <div class="feature reveal"><div class="num">04</div><h3>الأكثر مبيعاً وإعجاباً</h3><p>اكتشفي المنتجات التي يفضّلها عملاؤنا ويختارونها.</p></div>
+        <div class="feature reveal"><div class="num">05</div><h3>بحث وإشعارات</h3><p>ابحثي عن منتجك بسرعة، ووصلك كل جديد عبر الإشعارات.</p></div>
+        <div class="feature reveal"><div class="num">06</div><h3>خصوصيتك محفوظة</h3><p>لا يجمع التطبيق بياناتك الشخصية، حسب إفصاح الخصوصية في App Store.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section class="gallery" id="screens">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">لقطات من التطبيق</span>
+        <h2>تصميم أنيق بلمسة فاخرة</h2>
+        <p>واجهة عربية بسيطة تجعل التسوّق متعة.</p>
+      </div>
+      <div class="shots">
+        <figure class="reveal"><img src="assets/shot1.jpg" alt="الصفحة الرئيسية والأقسام" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/shot2.jpg" alt="الأكثر مبيعاً والأكثر إعجاباً" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/shot3.jpg" alt="لقطة من التطبيق" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/shot4.jpg" alt="لقطة من التطبيق" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <img class="about-logo reveal" src="assets/icon.jpg" alt="شعار محمد سهم 2016">
+      <div class="reveal">
+        <span class="kicker" style="color:var(--gold);font-weight:700">من نحن</span>
+        <h2>محمد سهم، اسم تثقين به منذ 2016</h2>
+        <p>بدأت رحلتنا عام 2016 بهدف واحد: أن نوفّر لكِ منتجات تجميل أصلية بجودة عالية. واليوم صار متجرنا بالكامل في تطبيق واحد تحملينه في جيبك.</p>
+        <p>تصفّحي الأقسام، واكتشفي أحدث المنتجات والأكثر مبيعاً، واطلبي ما تحبين بسهولة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <h2>حمّلي التطبيق الآن مجاناً</h2>
+        <p>متوفر على iPhone وiPad وأجهزة Android.</p>
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/us/app/%D9%83%D9%88%D8%B2%D9%85%D8%AA%D9%83-%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D9%87%D9%85/id6754592622" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.24 1.83-3.32 1.91-3.37-1.04-1.52-2.66-1.73-3.24-1.75-1.38-.14-2.69.81-3.39.81-.7 0-1.78-.79-2.92-.77-1.5.02-2.89.87-3.66 2.22-1.56 2.71-.4 6.72 1.12 8.92.74 1.07 1.63 2.28 2.79 2.24 1.12-.05 1.54-.72 2.89-.72 1.35 0 1.73.72 2.91.7 1.2-.02 1.96-1.09 2.7-2.17.85-1.24 1.2-2.45 1.22-2.51-.03-.01-2.33-.9-2.35-3.56zM14.15 6.02c.62-.75 1.03-1.78.92-2.82-.89.04-1.96.59-2.6 1.34-.57.66-1.07 1.72-.94 2.73.99.08 2-.5 2.62-1.25z"/></svg>
+            <span><small>حمّليه من</small><b>App Store</b></span>
+          </a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.faya.sahm&hl=ar" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 2.2 13.5 12l-9.9 9.8c-.36-.2-.6-.6-.6-1.1V3.3c0-.5.24-.9.6-1.1z"/><path fill="#FBBC04" d="m17 8.5-3.5 3.5L17 15.5l3.9-2.2c.8-.5.8-1.7 0-2.2L17 8.5z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.2 0L17 8.5 13.5 12 3.6 2.2z"/><path fill="#EA4335" d="M13.5 12 17 15.5 4.8 21.8c-.4.2-.9.2-1.2 0l9.9-9.8z"/></svg>
+            <span><small>احصلي عليه من</small><b>Google Play</b></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="y">2026</span> كوزمتك محمد سهم. جميع الحقوق محفوظة.</span>
+    <nav>
+      <a href="https://faya.dev/privacy/" target="_blank" rel="noopener">سياسة الخصوصية</a>
+      <a href="#download">تحميل التطبيق</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
