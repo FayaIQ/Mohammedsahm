@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.faya.sahm",
+      "sha256_cert_fingerprints": [
+        "D2:C9:2B:0B:3F:C3:E2:94:EC:C4:CC:9E:21:D6:38:B2:23:FB:CA:EE:84:F5:57:23:BD:E5:18:04:0E:D9:D4:2E",
+        "9D:69:D5:06:A7:0F:1A:F0:47:8A:A3:D5:FD:38:01:52:D8:C6:1E:F9:35:3A:91:FD:54:AC:C6:C4:D7:7A:38:86"
+      ]
+    }
+  }
+]

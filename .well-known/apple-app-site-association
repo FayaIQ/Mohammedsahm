@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "JRVELNQS84.com.faya.sahm",
+        "paths": [
+          "/*/products/*",
+          "/*/categories/*",
+          "/*/brands/*",
+          "/*/offers",
+          "/*/offers/*"
+        ]
+      }
+    ]
+  }
+}
